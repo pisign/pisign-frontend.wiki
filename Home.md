@@ -15,6 +15,15 @@ Communication for the project mostly takes place on Gitter:
 
 Feel free to reach out if you have any questions!
 
+# Types of Widget
+
+* Clock (displays the time and date)
+* Slideshow (rotates through photos)
+* Text (displays a static text)
+* Twitter (displays the most current tweets for a user)
+* Weather (displays temperature for a specific zip code)
+* SysInfo (displays basic system information such as memory usage)
+
 # Adding a new frontend widget
 
 There are a few changes you need to make to add a new frontend widget.
